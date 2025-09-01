@@ -1,0 +1,5 @@
+{
+    "ruby.lsp.useBundler": true,
+    "ruby.lsp.bundlerPath": "/Users/ivansokolov/RubyProjects/testapp",
+    "ruby.useLanguageServer": true
+}
